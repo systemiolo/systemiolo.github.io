@@ -1,0 +1,158 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Global Styles */
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* Header Styles */
+header {
+  background-color: #0a4a5b;
+  padding: 20px 0;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo img {
+  height: 50px;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+}
+
+header ul li {
+  margin-left: 20px;
+}
+
+header ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Hero Section */
+.hero {
+  background-color: #8B0000;  /* Dark red color */
+  color: #fff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero .hero-description {
+  font-size: 18px;
+  color: white; /* Hero text color is white */
+  margin-bottom: 20px;
+}
+
+.hero .btn {
+  background-color: #fff;  /* White button */
+  color: #8B0000;  /* Dark red text */
+  padding: 12px 25px;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 5px;
+  text-transform: uppercase;
+  border: 2px solid #8B0000;
+}
+
+.hero .btn:hover {
+  background-color: #d4080c;  /* Darker red for hover */
+  color: #fff;
+}
+
+/* Main Content */
+main {
+  padding: 50px 0;
+  background-color: #f4f4f4;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+section h2 {
+  font-size: 28px;
+  color: #0a4a5b;
+  margin-bottom: 20px;
+}
+
+section p, section ul {
+  font-size: 16px;
+  color: #555;
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #000;  /* Black footer */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer p {
+  font-size: 14px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  header nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header ul {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  header ul li {
+    margin: 5px 0;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero .hero-description {
+    font-size: 16px;
+  }
+
+  .hero .btn {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+}
